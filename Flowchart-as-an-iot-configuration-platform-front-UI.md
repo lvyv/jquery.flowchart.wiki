@@ -1,1 +1,1 @@
-This project is based on Sébastien's work[Sébastien Drouyer](http://sebastien.drouyer.com).
+This project is based on [Sébastien Drouyer](http://sebastien.drouyer.com)'s work.
