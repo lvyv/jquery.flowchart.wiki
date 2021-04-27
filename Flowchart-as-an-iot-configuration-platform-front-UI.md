@@ -1,1 +1,1 @@
-Welcome to the jquery.flowchart wiki!
+This project is based on Sébastien.
